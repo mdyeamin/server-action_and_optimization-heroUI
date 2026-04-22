@@ -1,0 +1,74 @@
+{
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Design homepage UI",
+      "description": "Create responsive homepage layout using Tailwind CSS",
+      "status": "In Progress",
+      "priority": "High",
+      "dueDate": "2026-04-22",
+      "assignedTo": "Yeamin",
+      "createdAt": "2026-04-18"
+    },
+    {
+      "id": 2,
+      "title": "Setup JSON Server",
+      "description": "Create mock API for products and books data",
+      "status": "Completed",
+      "priority": "Medium",
+      "dueDate": "2026-04-19",
+      "assignedTo": "Yeamin",
+      "createdAt": "2026-04-17"
+    },
+    {
+      "id": 3,
+      "title": "Implement product filter",
+      "description": "Filter products by category and price range",
+      "status": "Pending",
+      "priority": "High",
+      "dueDate": "2026-04-25",
+      "assignedTo": "Yeamin",
+      "createdAt": "2026-04-18"
+    },
+    {
+      "id": 4,
+      "title": "Add pagination",
+      "description": "Paginate product list for better performance",
+      "status": "In Progress",
+      "priority": "Medium",
+      "dueDate": "2026-04-24",
+      "assignedTo": "Yeamin",
+      "createdAt": "2026-04-19"
+    },
+    {
+      "id": 5,
+      "title": "Create book details page",
+      "description": "Dynamic route for viewing single book info",
+      "status": "Pending",
+      "priority": "Low",
+      "dueDate": "2026-04-28",
+      "assignedTo": "Yeamin",
+      "createdAt": "2026-04-20"
+    },
+    {
+      "id": 6,
+      "title": "Fix image loading issue",
+      "description": "Resolve Next.js image domain configuration error",
+      "status": "Completed",
+      "priority": "High",
+      "dueDate": "2026-04-20",
+      "assignedTo": "Yeamin",
+      "createdAt": "2026-04-20"
+    },
+    {
+      "id": 7,
+      "title": "Add search functionality",
+      "description": "Search books and products by keyword",
+      "status": "Pending",
+      "priority": "Medium",
+      "dueDate": "2026-04-26",
+      "assignedTo": "Yeamin",
+      "createdAt": "2026-04-20"
+    }
+  ]
+}
